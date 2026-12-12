@@ -8,7 +8,7 @@ import { newChain, playHue, addForge, consumeBurst, FORGE_MAX } from './spectrum
 
 export function spawnFoe(def, rng, isBoss = false) {
   return {
-    defId: def.id, name: def.name, shape: def.shape, hue: def.hue || rng.pick(HUES).id,
+    defId: def.id, name: def.name, shape: def.shape, hue: def.hue || HUES[[...def.id].reduce((a, ch) => a + ch.charCodeAt(0), 0) % 4].id,
     hp: def.hp, maxHp: def.hp, block: 0, dmg: def.dmg, pattern: def.pattern,
     step: rng.int(0, def.pattern.length - 1), intent: null,
     vuln: 0, weak: 0, burn: 0, str: 0, isBoss, mechanic: def.mechanic || '',

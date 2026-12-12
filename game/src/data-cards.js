@@ -26,7 +26,7 @@ export const TEMPLATES = [
   { key: 'echo',    word: 'Echo',    kind: 'copy',     cost: 1, v: [1, 1, 2],     text: (n) => `Copy ${n} random card${n > 1 ? 's' : ''} in hand.` },
   { key: 'refine',  word: 'Refine',  kind: 'discard',  cost: 0, v: [2, 3, 4],     text: (n) => `Discard a card: gain ${n} Forge and draw 1.` },
   { key: 'anchor',  word: 'Anchor',  kind: 'retain',   cost: 1, v: [5, 8, 12],    text: (n) => `Gain ${n} Block. It is kept next turn.` },
-  { key: 'shatter', word: 'Shatter', kind: 'exhaustblast', cost: 2, v: [16, 24, 34], exhaust: true, text: (n) => `Deal ${n} damage. Exhaust.` },
+  { key: 'shatter', word: 'Shatter', kind: 'exhaustblast', cost: 2, v: [14, 20, 28], exhaust: true, text: (n) => `Deal ${n} damage. Exhaust.` },
   { key: 'siphon',  word: 'Siphon',  kind: 'drain',    cost: 1, v: [5, 8, 12],    text: (n) => `Deal ${n} damage. Heal half.` },
 ];
 const RARITY = ['Common', 'Rare', 'Epic'];

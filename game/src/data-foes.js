@@ -23,7 +23,6 @@ const ARCHETYPES = [
   { key: 'sentinel',  name: 'Sentinel',       hp: 40, shape: 'shield', pattern: ['attack', 'buff', 'heavy'] },
 ];
 const ACT_PREFIX = ['', 'Refracted ', 'Umbral '];
-const ACT_HUES = ['cyan', 'gold', 'violet'];
 function buildFoes() {
   const out = [];
   for (const a of ARCHETYPES)
@@ -32,7 +31,6 @@ function buildFoes() {
         id: `${a.key}-${act}`, archetype: a.key, act,
         name: ACT_PREFIX[act] + a.name, shape: a.shape, pattern: a.pattern,
         hp: Math.round(a.hp * (1 + act * 0.55)), dmg: 5 + act * 3,
-        hue: ACT_HUES[act],
       });
   return out;
 }

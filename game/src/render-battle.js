@@ -50,7 +50,7 @@ export function battleHTML(run, ui) {
     return `<div class="combatant foe ${foe.hp <= 0 ? 'dead' : ''} ${ui.target === i ? 'targeted' : ''}"
         data-action="target" data-index="${i}">
       ${foe.hp > 0 && it ? `<div class="intent ${safe ? 'safe' : ''}" title="Intent: what it does after your turn">${it.label}</div>` : '<div class="intent safe">✕</div>'}
-      ${foeArt(foe, foe.isBoss ? 205 : 148)}
+      ${foeArt(foe, foe.isBoss ? 196 : 134)}
       ${floats}
       <div class="name">${foe.name}</div>
       ${foe.mechanic ? `<div class="sub">${foe.mechanic}</div>` : ''}
@@ -73,7 +73,7 @@ export function battleHTML(run, ui) {
     ${burst ? '<div class="burst-flash"></div>' : ''}
     <div class="arena">
       <div class="combatant">
-        ${heroArt(hero, 158)}
+        ${heroArt(hero, 142)}
         <div class="name">${hero.name}</div>
         <div class="hpbar"><div class="fill" style="width:${run.hp / run.maxHp * 100}%"></div>
           <div class="num">♥ ${run.hp}/${run.maxHp}</div></div>
